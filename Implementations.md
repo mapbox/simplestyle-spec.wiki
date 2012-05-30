@@ -1,1 +1,1 @@
-* [mmg](http://mapbox.com/mmg/) adds simplestyle and [GeoJSON](http://www.geojson.org/) to [Modest Maps](http://modestmaps.com/)
+* **js** [mmg](http://mapbox.com/mmg/) adds simplestyle and [GeoJSON](http://www.geojson.org/) to [Modest Maps](http://modestmaps.com/)
