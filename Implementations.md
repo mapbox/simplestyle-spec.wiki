@@ -1,1 +1,1 @@
-* **js** [markers.js](http://github.com/mapbox/markers.js/), part of [mapbox.js](http://mapbox.com/mapbox.js/) adds simplestyle and [GeoJSON](http://www.geojson.org/) to [Modest Maps](http://modestmaps.com/)
+* **js** [markers.js](http://github.com/mapbox/markers.js/), part of [mapbox.js](http://mapbox.com/mapbox.js/) adds simplestyle and [GeoJSON](http://www.geojson.org/) to [Leaflet.js](http://leafletjs.com/)
