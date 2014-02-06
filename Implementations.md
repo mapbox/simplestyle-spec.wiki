@@ -1,1 +1,2 @@
 * **js** [markers.js](http://github.com/mapbox/markers.js/), part of [mapbox.js](http://mapbox.com/mapbox.js/) adds simplestyle and [GeoJSON](http://www.geojson.org/) to [Leaflet.js](http://leafletjs.com/)
+* **js** GitHub [supports Simplestyle Spec](https://help.github.com/articles/mapping-geojson-files-on-github) in its GeoJSON rendering. ([example](https://github.com/blog/1772-diffable-more-customizable-maps))
