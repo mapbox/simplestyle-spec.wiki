@@ -3,3 +3,4 @@
 * **js/php** mapbender2 (http://www.mapbender2.org/Changelog_2.8) ([example](http://www.geoportal.rlp.de/portal/karten.html?mb_user_myGui=Geoportal-RLP-digitize))
 * **js** [Cesium](http://cesiumjs.org) ([example](http://cesiumjs.org/2014/10/01/Cesium-version-1.2-released/))
 * **js/C++** [geojson-mapnikify](https://github.com/mapbox/geojson-mapnikify)
+* **js** [kartotherian/geoshapes](https://github.com/kartotherian/geoshapes) accepts simplestyle styles
